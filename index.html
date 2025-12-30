@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Form Binding 1</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <div class="temp">
+        <h2>Login Basic Form</h2>
+        <div class="input-field">
+            <label>Username</label>
+            <input type="text" id="user1"/>
+        </div>
+        <div class="input-field">
+            <label>password</label>
+            <input type="text" id="pwd1"/>
+        </div>
+        <button onclick="onFormSubmit()" >Login</button>
+    </div>
+
+
+    <form id="Loginform1">
+        <h2>Login With Form ID</h2>
+        <div class="input-field">
+            <label>Username</label>
+            <input type="text" id="user">
+        </div>
+        <div class="input-field">
+            <label>password</label>
+            <input type="text" id="pass">
+        </div>
+        <button>Login</button>
+    </form>
+
+    <form id="Loginform2">
+        <h2>LoginWith FormData</h2>
+        <div class="input-field">
+            <label>Username</label>
+            <input type="text" id="Username">
+      </div>
+      <div class="input-field">
+        <label>password</label>
+        <input type="text" id="password">
+      </div>
+      <button>Login</button>
+    </form>
+
+
+</body>
+</html>

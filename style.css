@@ -1,0 +1,63 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+ body{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(210deg,rgb(180, 160, 60));
+    padding: 0 3%;
+    display: grid;
+    place-content: center;
+    grid-template-columns: 350px 350px 350px;
+    gap: 1.5em;
+}
+form,
+.temp{
+    width: 100%;
+    background:white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.3);
+}
+form h2,
+.temp h2{
+    margin-bottom: 20px;
+
+}
+form .input-field,
+.temp .input-field{
+    width: 100%;
+    margin-bottom: 12px;
+}
+form .input-field label,
+.temp.input-field label{
+    font-size:  14px;
+    font-weight: 520;
+    color:#777;
+}
+form .input-field input,
+.temp .input-field input{
+    width: 100%;
+    margin-top: 5px;
+    padding: 9px;
+    border-radius: 5px;
+    border: 2px solid #eee;
+    outline: none;
+}
+form  button,
+.temp button{
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background: black;
+    color: white;
+    border: 2px solid black;
+    
+}
+form .input-field:focus-within input{
+    border: 2px solid black;
+}
